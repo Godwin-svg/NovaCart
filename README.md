@@ -25,3 +25,7 @@ Build a complete engineering platform that supports:
 - docs/ - Architecture and operational documentation
 
 This repository will evolve throughout the bootcamp.
+
+Version 0.1
+
+Repository successfully initialized.
