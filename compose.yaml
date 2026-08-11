@@ -1,0 +1,24 @@
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: novacart-backend   
+    ports:
+      - "4000:4000"
+    restart: unless-stopped 
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: novacart-frontend
+    ports:
+      - "3001:3001"
+    restart: unless-stopped
+
+    environment:
+      - VITE_API_URL:http://localhost:3000
+  
+    depends_on:
+      - backend 
